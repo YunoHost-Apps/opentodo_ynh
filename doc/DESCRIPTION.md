@@ -1,1 +1,1 @@
-Une application de gestion des tâches gratuite et open source que vous pouvez installer sur votre propre serveur ou faire héberger par un prestataire. Elle fonctionne aussi bien sur votre téléphone que sur votre ordinateur, même hors ligne, vous permet de partager des listes avec votre famille ou votre équipe, et vous garantit la maîtrise totale de vos données.
+A free, open-source to-do app you run on your own server. It works on your phone and your computer, even offline, shares lists with your family or your team, and keeps your data with you.
